@@ -33,7 +33,7 @@ export default function ForgotPasswordPage() {
   );
 
   return (
-    <div className="relative flex min-h-dvh flex-1 flex-col overflow-hidden">
+    <div className="relative flex flex-1 flex-col">
       <div
         aria-hidden
         className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_top,_rgba(244,247,238,0.95),_transparent_58%),radial-gradient(ellipse_at_bottom_right,_rgba(212,221,184,0.45),_transparent_46%)]"

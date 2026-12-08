@@ -1,4 +1,5 @@
 import { SessionChrome } from "@/app/ui/session-chrome";
+import { SiteFooter } from "@/app/ui/site-footer";
 import { translateJoueur } from "@/lib/joueur-i18n";
 
 export function PlayerShell({
@@ -12,6 +13,11 @@ export function PlayerShell({
 }) {
   const t = (key: Parameters<typeof translateJoueur>[0]) =>
     translateJoueur(key, locale ?? "fr");
+  const links = [
+    { href: "/joueur", label: t("navHome") },
+    { href: "/joueur/stages", label: t("navStages") },
+    { href: "/compte", label: t("navAccount") },
+  ];
 
   return (
     <div className="flex flex-1 flex-col">
@@ -20,13 +26,14 @@ export function PlayerShell({
         badge="Joueur"
         email={email}
         variant="player"
-        links={[
-          { href: "/joueur", label: t("navHome") },
-          { href: "/joueur/stages", label: t("navStages") },
-          { href: "/compte", label: t("navAccount") },
-        ]}
+        links={links}
       />
-      {children}
+      <div className="flex-1">{children}</div>
+      <SiteFooter
+        variant="player"
+        tagline={t("footerTagline")}
+        links={links}
+      />
     </div>
   );
 }

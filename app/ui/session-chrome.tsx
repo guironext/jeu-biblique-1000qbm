@@ -69,7 +69,22 @@ export function SessionChrome({
             className="flex min-w-0 items-center gap-2.5 rounded-xl outline-none focus-visible:ring-2 focus-visible:ring-olive-700/50"
           >
             <BrandLogo size="header" tone={isAdmin ? "dark" : "light"} />
-            <span className="sr-only">{brand}</span>
+            <span className="min-w-0">
+              <span
+                className={`block truncate text-sm font-semibold tracking-tight sm:text-base ${
+                  isAdmin ? "text-white" : "text-stone-900"
+                }`}
+              >
+                {brand}
+              </span>
+              <span
+                className={`hidden text-[11px] font-medium tracking-[0.16em] uppercase sm:block ${
+                  isAdmin ? "text-amber-200/80" : "text-olive-800"
+                }`}
+              >
+                Jeu biblique
+              </span>
+            </span>
             {badge ? (
               <span
                 className={

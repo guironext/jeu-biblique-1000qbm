@@ -1,4 +1,5 @@
 import { HomeHero } from "@/app/ui/home-hero";
+import { PublicShell } from "@/app/ui/public-shell";
 import { getCurrentSession } from "@/lib/dal";
 import { Source_Serif_4 } from "next/font/google";
 
@@ -18,10 +19,12 @@ export default async function Home() {
         : "/onboarding";
 
   return (
-    <HomeHero
-      href={href}
-      signedIn={Boolean(session?.userId)}
-      headingClassName={sourceSerif.className}
-    />
+    <PublicShell>
+      <HomeHero
+        href={href}
+        signedIn={Boolean(session?.userId)}
+        headingClassName={sourceSerif.className}
+      />
+    </PublicShell>
   );
 }

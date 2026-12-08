@@ -50,7 +50,7 @@ function ResetPasswordContent() {
 
   if (tokenStatus === "validating") {
     return (
-      <div className="flex min-h-dvh items-center justify-center">
+      <div className="flex flex-1 items-center justify-center py-16">
         <p className="text-sm text-stone-600">Vérification du lien...</p>
       </div>
     );
@@ -58,7 +58,7 @@ function ResetPasswordContent() {
 
   if (tokenStatus === "invalid") {
     return (
-      <div className="relative flex min-h-dvh flex-1 flex-col overflow-hidden">
+      <div className="relative flex flex-1 flex-col">
         <div
           aria-hidden
           className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_top,_rgba(244,247,238,0.95),_transparent_58%),radial-gradient(ellipse_at_bottom_right,_rgba(212,221,184,0.45),_transparent_46%)]"
@@ -96,7 +96,7 @@ function ResetPasswordContent() {
   }
 
   return (
-    <div className="relative flex min-h-dvh flex-1 flex-col overflow-hidden">
+    <div className="relative flex flex-1 flex-col">
       <div
         aria-hidden
         className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_top,_rgba(244,247,238,0.95),_transparent_58%),radial-gradient(ellipse_at_bottom_right,_rgba(212,221,184,0.45),_transparent_46%)]"

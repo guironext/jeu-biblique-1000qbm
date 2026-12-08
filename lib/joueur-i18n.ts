@@ -16,6 +16,7 @@ type JoueurTranslations = {
   navHome: string;
   navStages: string;
   navAccount: string;
+  footerTagline: string;
   stagesPageTitle: string;
   stagesPageSubtitle: string;
   stagesPageDescription1: string;
@@ -67,6 +68,8 @@ const translations: Record<LocaleCode, JoueurTranslations> = {
     navHome: "Accueil",
     navStages: "Stages",
     navAccount: "Mon compte",
+    footerTagline:
+      "Un parcours de questions à choix unique, stage après stage.",
     stagesPageTitle: "Accueil des stages",
     stagesPageSubtitle: "Le jeu, en quelques règles",
     stagesPageDescription1:
@@ -118,6 +121,7 @@ const translations: Record<LocaleCode, JoueurTranslations> = {
     navHome: "Home",
     navStages: "Stages",
     navAccount: "My Account",
+    footerTagline: "A single-choice question journey, stage after stage.",
     stagesPageTitle: "Stages Home",
     stagesPageSubtitle: "The game, in a few rules",
     stagesPageDescription1:
@@ -170,6 +174,8 @@ const translations: Record<LocaleCode, JoueurTranslations> = {
     navHome: "Inicio",
     navStages: "Etapas",
     navAccount: "Mi Cuenta",
+    footerTagline:
+      "Un recorrido de preguntas de opción única, etapa tras etapa.",
     stagesPageTitle: "Inicio de etapas",
     stagesPageSubtitle: "El juego, en pocas reglas",
     stagesPageDescription1:
@@ -222,6 +228,8 @@ const translations: Record<LocaleCode, JoueurTranslations> = {
     navHome: "Startseite",
     navStages: "Stufen",
     navAccount: "Mein Konto",
+    footerTagline:
+      "Eine Reise mit Einfachauswahl-Fragen, Stufe für Stufe.",
     stagesPageTitle: "Stufen-Startseite",
     stagesPageSubtitle: "Das Spiel, in wenigen Regeln",
     stagesPageDescription1:
@@ -274,6 +282,7 @@ const translations: Record<LocaleCode, JoueurTranslations> = {
     navHome: "Início",
     navStages: "Etapas",
     navAccount: "Minha Conta",
+    footerTagline: "Uma jornada de perguntas de escolha única, etapa após etapa.",
     stagesPageTitle: "Início das etapas",
     stagesPageSubtitle: "O jogo, em poucas regras",
     stagesPageDescription1:
