@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import { MotionLink, fadeUp, hoverLift, stagger, tap } from "@/app/ui/page-motion";
+import { StageDiploma, type DiplomaTemplate } from "@/app/ui/stage-diploma";
 
 function SuccessIcon() {
   return (
@@ -29,6 +30,7 @@ export function SuccessResult({
   scoreText,
   buttonText,
   headingClassName,
+  diploma,
 }: {
   stageId: string;
   title: string;
@@ -36,10 +38,17 @@ export function SuccessResult({
   scoreText: string;
   buttonText: string;
   headingClassName: string;
+  diploma?: {
+    playerName: string;
+    downloadLabel: string;
+    templateId: DiplomaTemplate;
+  };
 }) {
   return (
     <motion.main
-      className="mx-auto w-full max-w-2xl flex-1 px-4 py-10 sm:px-6"
+      className={`mx-auto w-full flex-1 px-4 py-10 sm:px-6 ${
+        diploma ? "max-w-4xl" : "max-w-2xl"
+      }`}
       initial="hidden"
       animate="show"
       variants={stagger}
@@ -48,15 +57,29 @@ export function SuccessResult({
         variants={fadeUp}
         className="flex flex-col items-center text-center"
       >
-        <div className="rounded-full bg-green-100 p-6">
-          <SuccessIcon />
-        </div>
+        {diploma ? null : (
+          <div className="rounded-full bg-green-100 p-6">
+            <SuccessIcon />
+          </div>
+        )}
 
         <h1
-          className={`${headingClassName} mt-6 text-3xl font-bold text-stone-900 sm:text-4xl`}
+          className={`${headingClassName} text-3xl font-bold text-stone-900 sm:text-4xl ${
+            diploma ? "" : "mt-6"
+          }`}
         >
           {title}
         </h1>
+
+        {diploma ? (
+          <div className="mt-6 w-full">
+            <StageDiploma
+              playerName={diploma.playerName}
+              downloadLabel={diploma.downloadLabel}
+              templateId={diploma.templateId}
+            />
+          </div>
+        ) : null}
 
         <p className="mt-4 text-lg leading-relaxed text-stone-600">
           {message}

@@ -40,6 +40,7 @@ type JoueurTranslations = {
   successMessage: string;
   successButton: string;
   successScore: string;
+  diplomaDownload: string;
   failureTitle: string;
   failureMessage: string;
   failureButton: string;
@@ -96,6 +97,7 @@ const translations: Record<LocaleCode, JoueurTranslations> = {
     successMessage: "Vous avez réussi cette section avec brio. Continuez comme ça !",
     successButton: "Félicitations Continue Ainsi",
     successScore: "Votre score : {score}/{total} ({percent}%)",
+    diplomaDownload: "Télécharger le diplôme",
     failureTitle: "Pas encore cette fois",
     failureMessage: "Vous n'avez pas atteint le seuil de 80%. Essayez à nouveau !",
     failureButton: "Reprendre la Partie",
@@ -148,6 +150,7 @@ const translations: Record<LocaleCode, JoueurTranslations> = {
     successMessage: "You passed this section with flying colors. Keep it up!",
     successButton: "Continue",
     successScore: "Your score: {score}/{total} ({percent}%)",
+    diplomaDownload: "Download diploma",
     failureTitle: "Not quite there",
     failureMessage: "You didn't reach the 80% threshold. Try again!",
     failureButton: "Try Again",
@@ -202,6 +205,7 @@ const translations: Record<LocaleCode, JoueurTranslations> = {
     successMessage: "Pasaste esta sección con gran éxito. ¡Sigue así!",
     successButton: "Continuar",
     successScore: "Tu puntuación: {score}/{total} ({percent}%)",
+    diplomaDownload: "Descargar el diploma",
     failureTitle: "Aún no",
     failureMessage: "No alcanzaste el umbral del 80%. ¡Inténtalo de nuevo!",
     failureButton: "Intentar de nuevo",
@@ -256,6 +260,7 @@ const translations: Record<LocaleCode, JoueurTranslations> = {
     successMessage: "Sie haben diesen Abschnitt mit Bravour bestanden. Weiter so!",
     successButton: "Weiter",
     successScore: "Ihre Punktzahl: {score}/{total} ({percent}%)",
+    diplomaDownload: "Diplom herunterladen",
     failureTitle: "Noch nicht ganz",
     failureMessage: "Sie haben die 80%-Schwelle nicht erreicht. Versuchen Sie es erneut!",
     failureButton: "Erneut versuchen",
@@ -309,6 +314,7 @@ const translations: Record<LocaleCode, JoueurTranslations> = {
     successMessage: "Você passou nesta seção com louvor. Continue assim!",
     successButton: "Continuar",
     successScore: "Sua pontuação: {score}/{total} ({percent}%)",
+    diplomaDownload: "Baixar o diploma",
     failureTitle: "Ainda não",
     failureMessage: "Você não atingiu o limite de 80%. Tente novamente!",
     failureButton: "Tentar novamente",
